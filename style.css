@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-color:aliceblue;
+    padding: 10px;
+}
+
+.to-do {
+    width: 100%;
+    max-width: 540px;
+    background: rgb(73, 119, 179);
+    margin: 100px auto 2px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+}
+
+.to-do h2 {
+    color: white;
+    text-align: center;
+}
+
+input[type = "text"] {
+    border-radius:10px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-weight: 14px;
+    margin-top: 10px;
+    width: 100%;
+    height: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+}
+
+.addbutton {
+    background-color: white;
+    padding:15px;
+    cursor: pointer;
+    border-radius: 5px;
+    color: green;
+    margin: 10px 140px ;
+    width: 100px;
+    font-family: Arial, Helvetica, sans-serif ;
+    font-size: larger;
+    border:1px solid green;
+    width: 200px;
+}
+
+ul li.checked {
+    color: grey;
+    text-decoration: line-through;
+}
+
+.task-empty {
+    color: white;
+    display: none;
+    margin: 1px;
+}
+
+#list-items li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 8px 0;
+    padding: 8px;
+    background: #f1f1f1;
+    border-radius: 6px;
+    list-style: none;
+}
+
+.btn-container {
+    display: flex;
+    gap: 8px; 
+}
+
+#list-items button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+
+.edit-btn {
+    background-color: #3498db;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #2980b9;
+}
